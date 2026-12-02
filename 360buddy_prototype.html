@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="360buddy_prototype.css">
+        <title>360Buddy</title>
+    </head>
+    <div class="sidenav">
+        <a href="#">360Buddy</a>
+        <a href="#">Overview</a>
+        <a href="#">Vendors</a>
+        <a href="#">Inventory</a>
+        <a href="#">Orders</a>
+        <a href="#">Deliveries</a>
+        <a href="#">Messages</a>
+        <a href="#">Reports</a>
+        <a href="#">Settings</a>
+    </div>
+    <div class="main">
+        <div class="row">
+            <div class="card">
+                <h1 style="text-align:left">Good morning, Jesus</h1>
+                <p style="text-align:left"><small>Here's what's happening across your operations today.</small></p>
+            </div>
+        </div>
+        <br>
+        <div class="row">
+            <div class="column">
+                <div class="card">
+                    <p>Active orders</p>
+                    <h2>128</h2>
+                    <p><small>+12% vs. last week</small></p>
+                </div>
+            </div>
+            <div class="column">
+                <div class="card">
+                    <p>Inventory value</p>
+                    <h2>$84,320</h2>
+                    <p><small>+4.2% vs. last week</small></p>
+                </div>
+            </div>
+            <div class="column">
+                <div class="card">
+                    <p>Deliveries today</p>
+                    <h2>24</h2>
+                    <p><small>18 of 24 completed</small></p>
+                </div>
+            </div>
+            <div class="column">
+                <div class="card">
+                    <p>Active vendors</p>
+                    <h2>7</h2>
+                    <p><small>3 pending approval</small></p>
+                </div>
+            </div>
+        </div>
+        <br>
+        <div class="row">
+            <div class="column-recent-orders">
+                <div class="card">
+                    <h4>Recent Orders</h4>
+                    <div class="tab">
+                        <button class="tablinks" onclick="openTab(event, 'All Orders')">All Orders</button>
+                        <button class="tablinks" onclick="openTab(event, 'Processing')">Processing</button>
+                        <button class="tablinks" onclick="openTab(event, 'Ready to ship')">Ready to ship</button>
+                        <button class="tablinks" onclick="openTab(event, 'Completed')">Completed</button>
+                    </div>
+                    <table>
+                        <tr>
+                            <th>Order ID</th>
+                            <th>Customer ID</th>
+                            <th>Vendor</th>
+                            <th>Status</th>
+                            <th>Total</th>
+                            <th>Updated</th>
+                        </tr>
+                        <tr>
+                            <td>#ORD-2048</td>
+                            <td>#202606018294</td>
+                            <td>Amazon</td>
+                            <td>Processing</td>
+                            <td>$1,248.00</td>
+                            <td>2 min ago</td>
+                        </tr>
+                        <tr>
+                            <td>#ORD-2047</td>
+                            <td>#202510015893</td>
+                            <td>Storefront</td>
+                            <td>Ready to ship</td>
+                            <td>$856.00</td>
+                            <td>12 min ago</td>
+                        </tr>
+                        <tr>
+                            <td>#ORD-2046</td>
+                            <td>#202511218394</td>
+                            <td>Storefront</td>
+                            <td>In transit</td>
+                            <td>$2,140.00</td>
+                            <td>28 min ago</td>
+                        </tr>
+                        <tr>
+                            <td>#ORD-2045</td>
+                            <td>#202605078458</td>
+                            <td>Storefront</td>
+                            <td>Delivered</td>
+                            <td>$648.00</td>
+                            <td>45 min ago</td>
+                        </tr>
+                        <tr>
+                            <td>#ORD-2044</td>
+                            <td>#202604184539</td>
+                            <td>Amazon</td>
+                            <td>Processing</td>
+                            <td>$1,052.00</td>
+                            <td>1 hr ago</td>
+                        </tr>
+                    </table>
+                    <p style="text-align:left">Showing 5 of 128 orders</p>
+                </div>
+            </div>
+            <div class="column-needs-attention">
+                <div class="card">
+                    <h4>Needs Attention</h4>
+                    <h5 style="text-align:left">4 products running low</h5>
+                    <p style="text-align:left"><small>Stock is below the reorder point.</small></p>
+                    <p style="text-align:left">Review inventory ></p>
+                    <h5 style="text-align:left">2 vendors awaiting approval</h5>
+                    <p style="text-align:left"><small>New partners are ready to get started.</small></p>
+                    <p style="text-align:left">Review vendors ></p>
+                    <h5 style="text-align:left">1 delivery needs an update</h5>
+                    <p style="text-align:left"><small>Order #ORD-2039 is past is ETA.</small></p>
+                    <p style="text-align:left">Contact driver ></p>
+                </div>
+            </div>
+        </div>
+        <br>
+        <div class="row">
+            <div class="column-bottom">
+                <div class="card">
+                    <h4 style="text-align:left">Today's Deliveries</h4>
+                    <p style="text-align:left">18 of 24 completed</p>
+                    <p style="text-align:left">USPS - Arriving in 12 min</p>
+                    <p style="text-align:left"><small>#DEL-0892 - 12 stops - Route B</small></p>
+                    <p style="text-align:left">Amazon Shipping - Out for delivery</p>
+                    <p style="text-align:left"><small>#DEL-0893 - 8 stops - Route A</small></p>
+                    <p style="text-align:left">DHL Express - Scheduled (2:30 PM)</p>
+                    <p style="text-align:left"><small>#DEL-0894 - 6 stops - Route C</small></p>
+                </div>
+            </div>
+            <div class="column-bottom">
+                <div class="card">
+                    <h4 style="text-align:left">Customer Inbox</h4>
+                    <h5 style="text-align:left">Brooklyn H.</h5>
+                    <p style="text-align:left">Can I add another item to my order?</p>
+                    <p style="text-align:left"><small>#ORD-2048</small></p>
+                    <h5 style="text-align:left">Briar S.</h5>
+                    <p style="text-align:left">Thanks! The updated delivery time works for us.</p>
+                    <p style="text-align:left"><small>#ORD-2047</small></p>
+                    <h5 style="text-align:left">Kelvin C.</h5>
+                    <p style="text-align:left">Invoice received. Payment is on its way.</p>
+                    <p style="text-align:left"><small>#ORD-2045</small></p>
+                </div>
+            </div>
+        </div>
+    </div>
+</html>
